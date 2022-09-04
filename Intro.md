@@ -1,0 +1,1 @@
+Добро пожаловать в Wiki по [telegram-feedback-bot](https://github.com/MasterGroosha/telegram-feedback-bot)!
